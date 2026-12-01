@@ -25,6 +25,6 @@
  */
 
 /**
- * The version of the Validation library required to build these examlples.
+ * The version of the Validation library required to build these examples.
  */
-val validationVersion by extra("2.0.0-SNAPSHOT.395")
+val validationVersion by extra("2.0.0-SNAPSHOT.473")
