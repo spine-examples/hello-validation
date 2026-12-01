@@ -26,7 +26,7 @@
 
 plugins {
     module
-    id("io.spine.core-jvm") version "2.0.0-SNAPSHOT.080"
+    id("io.spine.core-jvm") version "2.0.0-SNAPSHOT.120"
 }
 
 // A runtime must be at least as new as the Protobuf gencode it loads. The Validation docs

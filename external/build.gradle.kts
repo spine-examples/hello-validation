@@ -26,19 +26,7 @@
 
 plugins {
     module
-    id("io.spine.validation") version "2.0.0-SNAPSHOT.462"
+    id("io.spine.validation") version "2.0.0-SNAPSHOT.473"
 }
 
 spineCompilerRemoteDebug(enabled = false)
-
-//TODO:2026-05-16:alexander.yevsyukov: Remove when CoreJvm upgrades to new Base.
-dependencies {
-    val spineBase = "io.spine:spine-base:2.0.0-SNAPSHOT.389"
-    configurations.all {
-        resolutionStrategy {
-            // Use the latest Base with `io.spine.string.TemplateString`.
-            force(spineBase)
-        }
-    }
-    spineCompiler(spineBase)
-}
