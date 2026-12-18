@@ -26,7 +26,7 @@
 
 plugins {
     module
-    id("io.spine.validation") version "2.0.0-SNAPSHOT.474"
+    id("io.spine.validation") version "2.0.0-M1"
 }
 
 spineCompilerRemoteDebug(enabled = false)
